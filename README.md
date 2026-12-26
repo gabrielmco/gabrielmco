@@ -36,7 +36,6 @@ Em paralelo, desenvolvo **sites comerciais, experiências editoriais e aplicativ
 ![Expo](https://img.shields.io/badge/Expo-0F172A?style=flat-square&logo=expo&logoColor=FFFFFF)
 ![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=3ECF8E)
 ![GSAP](https://img.shields.io/badge/GSAP-0F172A?style=flat-square&logo=greensock&logoColor=88CE02)
-![Three.js](https://img.shields.io/badge/Three.js-0F172A?style=flat-square&logo=three.js&logoColor=FFFFFF)
 ![Figma](https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma&logoColor=F24E1E)
 ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032)
 ![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel&logoColor=FFFFFF)
@@ -50,7 +49,7 @@ Em paralelo, desenvolvo **sites comerciais, experiências editoriais e aplicativ
 | **Pesquisa Institucional — Câmara Municipal** | Full-Stack / Setor Público | HTML5 · CSS3 · JavaScript · Supabase · Vercel | [Ver Online](https://pesquisa-institucional.vercel.app) *(repositório privado)* |
 | **Casa Toca do Lobo** | Cliente Real / Em Produção | HTML5 · SCSS · JavaScript · Vite · GSAP · Lenis | [Ver Online](https://www.tocadoloboibitipoca.com.br) · [Código](https://github.com/gabrielmco/Chale-toca-do-lobo) |
 | **HYPERVISION — Agência Criativa** | UI/UX & Motion | HTML5 · SCSS · JavaScript · GSAP · ARIA · SEO | [Ver Online](https://agencia-de-modelos.vercel.app) · [Código](https://github.com/gabrielmco/Agencia-de-Modelos) |
-| **Vila Refúgio — Chalés de Luxo** | React & 3D | React 19 · Vite 6 · Tailwind 4 · GSAP 3 · Lenis · Three.js | [Ver Online](https://vila-refugio-hotel-frontend.vercel.app) · [Código](https://github.com/gabrielmco/Vila-refugio-hotel) |
+| **Vila Refúgio — Chalés de Luxo** | React & UI/UX | React 19 · Vite 6 · Tailwind 4 · GSAP 3 · Lenis | [Ver Online](https://vila-refugio-hotel-frontend.vercel.app) · [Código](https://github.com/gabrielmco/Vila-refugio-hotel) |
 | **FiadoApp — Gestor de Vendas** | Mobile & Web Offline-First | React Native · Expo · AsyncStorage · Supabase · React · Recharts | [Mobile](https://github.com/gabrielmco/FiadoApp-mobile) · [Web](https://github.com/gabrielmco/FiadoApp-web) |
 | **Hotel Sul América** | Site Institucional | HTML5 · CSS3 · JavaScript · AOS | [Ver Online](https://hotel-sul-america-q62u.vercel.app) · [Código](https://github.com/gabrielmco/hotel-sul-america) |
 
