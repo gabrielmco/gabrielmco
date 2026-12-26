@@ -1,62 +1,63 @@
-# Olá, eu sou o Gabriel Mesquita 👋
+<div align="center">
 
-Desenvolvedor **Front-end & UI/UX Designer** formado em Análise e Desenvolvimento de Sistemas (**Estácio — Campus Juiz de Fora, MG**).
+# Gabriel Mesquita
 
-Atuo como **Gerente Web na Câmara Municipal de Lima Duarte** (CMS Plone, HTML e transparência pública) e desenvolvo **sites comerciais, landing pages, web apps e aplicativos mobile** com foco em performance, responsividade, SEO, acessibilidade e motion.
+**Desenvolvedor Front-end & UI/UX Designer** · Análise e Desenvolvimento de Sistemas (Estácio — Juiz de Fora, MG)
 
-## 🛠️ Tecnologias
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-mesquita-frontend/)
+[![Site em Produção](https://img.shields.io/badge/Cliente_em_Produção-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.tocadoloboibitipoca.com.br)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/gabrielmesquita_c)
 
-<p>
-  <img alt="HTML5" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />
-  <img alt="CSS3" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
-  <img alt="Sass" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" />
-  <img alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" />
-  <img alt="TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" />
-  <img alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" />
-  <img alt="Next.js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" />
-  <img alt="Tailwind CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" />
-  <img alt="Vite" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" />
-  <img alt="Supabase" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" />
-  <img alt="Figma" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" />
-  <img alt="Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" />
-</p>
+</div>
 
-## 🏆 Projetos em Destaque
+---
 
-### 🍲 [Quitandas Farm House](https://github.com/gabrielmco/quitandas-farm-house)
-Web app de delivery em Lima Duarte (MG) com carrinho interativo, checkout via WhatsApp e painel administrativo com **DRE Financeiro, BI Analytics e Curva ABC** (Vite 6, JavaScript ES6+, Supabase e keep-alive 24/7 via GitHub Actions / Vercel Cron).
-- [Ver Online](https://site-quitandas-farm-house.vercel.app)
+### Sobre mim
 
-### 🏡 [Casa Toca do Lobo](https://github.com/gabrielmco/Chale-toca-do-lobo)
-Site comercial em produção com domínio próprio para hospedagem em Ibitipoca (MG), com Vite, SCSS, GSAP (ScrollTrigger) e Lenis Smooth Scroll.
-- [Ver Online](https://www.tocadoloboibitipoca.com.br)
+Atuo como **Gerente Web & Desenvolvedor Front-end na Câmara Municipal de Lima Duarte (MG)**, responsável pela gestão do portal institucional em **CMS Plone** e pelo desenvolvimento full-stack do sistema de **Pesquisa Institucional** (com **Supabase**, dados públicos consolidados e criptografia dos dados dos votantes).
 
-### 🎬 [Frame House](https://github.com/gabrielmco/estudio-de-filmes-site)
-Site editorial para estúdio de cinema e coletivo autoral construído com **Next.js, React, TypeScript, Tailwind CSS, Framer Motion, GSAP e Lenis**.
-- [Ver Online](https://framehouse-estudio-cinema-coletivo.vercel.app)
+Em paralelo, desenvolvo **sites comerciais, experiências editoriais e aplicativos mobile** com foco em UI/UX, performance, acessibilidade (ARIA), SEO e motion.
 
-### 💎 [HYPERVISION](https://github.com/gabrielmco/Agencia-de-Modelos)
-Landing page de alto impacto visual com HTML5, SCSS, GSAP (ScrollTrigger), WebP, lazy loading, JSON-LD e acessibilidade ARIA.
-- [Ver Online](https://agencia-de-modelos.vercel.app)
+---
 
-### 🗳️ [Melhores do Ano Bom Jardim–MG](https://github.com/gabrielmco/melhores-do-ano)
-Plataforma web oficial de votação online com Supabase, Zod, SASS, GSAP e Lenis.
-- [Ver Online](https://melhores-do-ano-chi.vercel.app)
+### Stack & Ferramentas
 
-### 📱 [FiadoApp (Mobile)](https://github.com/gabrielmco/FiadoApp-mobile) & [FiadoApp (Web)](https://github.com/gabrielmco/FiadoApp-web)
-Sistema offline-first para gestão de vendas a prazo e clientes. Mobile em **React Native, Expo, Expo Router, TypeScript, AsyncStorage e Supabase**; Web em **React, TypeScript, Vite e Recharts**.
+**Front-end**
+![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=1572B6)
+![SASS](https://img.shields.io/badge/SASS%2FSCSS-0F172A?style=flat-square&logo=sass&logoColor=CC6699)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Vite](https://img.shields.io/badge/Vite-0F172A?style=flat-square&logo=vite&logoColor=A78BFA)
 
-### 🏨 [Hotel Sul América](https://github.com/gabrielmco/hotel-sul-america)
-Landing page institucional responsiva para apresentação do hotel.
-- [Ver Online](https://hotel-sul-america-q62u.vercel.app)
+**Mobile, Back-end & UI/UX**
+![React Native](https://img.shields.io/badge/React_Native-0F172A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-0F172A?style=flat-square&logo=expo&logoColor=FFFFFF)
+![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![GSAP](https://img.shields.io/badge/GSAP-0F172A?style=flat-square&logo=greensock&logoColor=88CE02)
+![Three.js](https://img.shields.io/badge/Three.js-0F172A?style=flat-square&logo=three.js&logoColor=FFFFFF)
+![Figma](https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma&logoColor=F24E1E)
+![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032)
+![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel&logoColor=FFFFFF)
 
-## 📫 Onde me encontrar
+---
 
-<p>
-  <a href="https://www.linkedin.com/in/gabriel-mesquita-frontend/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/gabrielmesquita_c">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+### Projetos em Destaque
+
+| Projeto | Tipo | Stack | Acesso |
+| :--- | :--- | :--- | :--- |
+| **Pesquisa Institucional — Câmara Municipal** | Full-Stack / Setor Público | HTML5 · CSS3 · JavaScript · Supabase · Vercel | [Ver Online](https://pesquisa-institucional.vercel.app) *(repositório privado)* |
+| **Casa Toca do Lobo** | Cliente Real / Em Produção | HTML5 · SCSS · JavaScript · Vite · GSAP · Lenis | [Ver Online](https://www.tocadoloboibitipoca.com.br) · [Código](https://github.com/gabrielmco/Chale-toca-do-lobo) |
+| **HYPERVISION — Agência Criativa** | UI/UX & Motion | HTML5 · SCSS · JavaScript · GSAP · ARIA · SEO | [Ver Online](https://agencia-de-modelos.vercel.app) · [Código](https://github.com/gabrielmco/Agencia-de-Modelos) |
+| **Vila Refúgio — Chalés de Luxo** | React & 3D | React 19 · Vite 6 · Tailwind 4 · GSAP 3 · Lenis · Three.js | [Ver Online](https://vila-refugio-hotel-frontend.vercel.app) · [Código](https://github.com/gabrielmco/Vila-refugio-hotel) |
+| **FiadoApp — Gestor de Vendas** | Mobile & Web Offline-First | React Native · Expo · AsyncStorage · Supabase · React · Recharts | [Mobile](https://github.com/gabrielmco/FiadoApp-mobile) · [Web](https://github.com/gabrielmco/FiadoApp-web) |
+| **Hotel Sul América** | Site Institucional | HTML5 · CSS3 · JavaScript · AOS | [Ver Online](https://hotel-sul-america-q62u.vercel.app) · [Código](https://github.com/gabrielmco/hotel-sul-america) |
+
+---
+
+<div align="center">
+
+<sub>Juiz de Fora / Lima Duarte, MG · Aberto a oportunidades Remoto, Híbrido ou Presencial</sub>
+
+</div>
